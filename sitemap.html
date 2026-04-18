@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Map | Thread &amp; Co.</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .sm-root {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.3rem;
+            font-style: italic;
+            color: var(--accent);
+            padding: 0.7rem 1.2rem;
+            background: var(--charcoal);
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            border-left: 3px solid var(--accent);
+        }
+        .sm-branch {
+            margin-left: 2rem;
+            border-left: 1px solid rgba(201,169,110,0.2);
+            padding-left: 1.5rem;
+        }
+        .sm-page { margin-bottom: 1.4rem; }
+        .sm-page a { font-size: 1rem; font-weight: 500; display: block; margin-bottom: 0.2rem; color: var(--white); }
+        .sm-page a:hover { color: var(--accent); }
+        .sm-page span { font-size: 0.82rem; color: var(--silver); }
+        .sm-sub { margin-left: 1.2rem; border-left: 1px solid rgba(201,169,110,0.12); padding-left: 1rem; margin-top: 0.5rem; list-style: none; }
+        .sm-sub li { font-size: 0.8rem; color: var(--text-dim); padding: 0.15rem 0; }
+        .sm-sub li::before { content: "-- "; color: var(--accent); }
+    </style>
+</head>
+<body>
+
+    <div class="topbar">Free shipping on orders over $75 &nbsp;&mdash;&nbsp; New arrivals every Friday</div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Thread<span>&</span>Co.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="links.html">Links</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-banner">
+        <h1>Site Map</h1>
+        <p>All pages at a glance</p>
+    </div>
+
+    <section class="section">
+        <div class="inner">
+            <div style="max-width:860px;">
+
+                <h2 style="font-style:italic; font-weight:300; margin-bottom:2rem;">Thread &amp; Co. Website Structure</h2>
+
+                <div class="sm-root">Thread &amp; Co. &mdash; threadandco.com</div>
+
+                <div class="sm-branch">
+
+                    <div class="sm-page">
+                        <a href="index.html">Home (index.html)</a>
+                        <span>Main landing page with image slider, featured products, size guide table and newsletter signup.</span>
+                        <ul class="sm-sub">
+                            <li>Auto-play image slider banner</li>
+                            <li>Category links (Men, Women, Outerwear, Accessories)</li>
+                            <li>New Arrivals product grid</li>
+                            <li>Sale promo banner</li>
+                            <li>Size guide table (colspan / rowspan)</li>
+                            <li>Newsletter signup form</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="shop.html">Shop (shop.html)</a>
+                        <span>Full product catalogue with local navigation by category and delivery information table.</span>
+                        <ul class="sm-sub">
+                            <li>Men's products</li>
+                            <li>Women's products</li>
+                            <li>Outerwear products</li>
+                            <li>Delivery and returns table</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="about.html">About (about.html)</a>
+                        <span>Brand story, team profiles and values table.</span>
+                        <ul class="sm-sub">
+                            <li>Our Story section</li>
+                            <li>Team profiles (3 members)</li>
+                            <li>Core values table (colspan / rowspan)</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="gallery.html">Gallery (gallery.html)</a>
+                        <span>AW26 lookbook with 8 thumbnail images linking to full-size views via lightbox.</span>
+                        <ul class="sm-sub">
+                            <li>8 thumbnail images (gallery-thumb1 to 8)</li>
+                            <li>Full-size lightbox viewer</li>
+                            <li>Keyboard and click-outside close support</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="contact.html">Contact (contact.html)</a>
+                        <span>Contact form with JavaScript validation, store information and email links.</span>
+                        <ul class="sm-sub">
+                            <li>Store address and opening hours</li>
+                            <li>Email link (hello@threadandco.com)</li>
+                            <li>Contact form (JS validated)</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="links.html">Links (links.html)</a>
+                        <span>External links to fashion publications and sustainability resources, all opening in new windows.</span>
+                        <ul class="sm-sub">
+                            <li>Fashion and Style links</li>
+                            <li>Sustainable Fashion links</li>
+                            <li>Quick reference table</li>
+                        </ul>
+                    </div>
+
+                    <div class="sm-page">
+                        <a href="sitemap.html">Site Map (sitemap.html)</a>
+                        <span>This page. Complete page and file reference for the site.</span>
+                    </div>
+
+                </div>
+
+                <div style="margin-top:3rem; overflow-x:auto;">
+                    <table class="styled-table">
+                        <caption>File Reference</caption>
+                        <thead>
+                            <tr>
+                                <th>File</th>
+                                <th>Page</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><a href="index.html">index.html</a></td><td>Home</td><td>Required entry point</td></tr>
+                            <tr><td><a href="shop.html">shop.html</a></td><td>Shop</td><td>Product catalogue</td></tr>
+                            <tr><td><a href="about.html">about.html</a></td><td>About</td><td>Brand information</td></tr>
+                            <tr><td><a href="gallery.html">gallery.html</a></td><td>Gallery</td><td>Required page</td></tr>
+                            <tr><td><a href="contact.html">contact.html</a></td><td>Contact</td><td>Required page with JS validation</td></tr>
+                            <tr><td><a href="links.html">links.html</a></td><td>Links</td><td>External links with _blank target</td></tr>
+                            <tr><td><a href="sitemap.html">sitemap.html</a></td><td>Site Map</td><td>Navigation reference</td></tr>
+                            <tr><td>style.css</td><td>Stylesheet</td><td>Shared across all pages, full-width layout</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo">Thread<span>&</span>Co.</span>
+                    <p>Premium clothing crafted for the modern wardrobe. Quality over quantity, always.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html#men">Men</a></li>
+                        <li><a href="shop.html#women">Women</a></li>
+                        <li><a href="shop.html#outerwear">Outerwear</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="links.html">Links</a></li>
+                        <li><a href="sitemap.html">Site Map</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <address>
+                        12 Stitch Street<br>Fashion District<br>New York, NY 10018<br><br>
+                        Tel: <a href="tel:+12125550188">+1 (212) 555-0188</a><br>
+                        Email: <a href="mailto:hello@threadandco.com">hello@threadandco.com</a>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Thread &amp; Co. | 12 Stitch Street, New York, NY 10018</p>
+                <nav aria-label="Secondary Navigation">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="links.html">Links</a>
+                    <a href="sitemap.html">Site Map</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

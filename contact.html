@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Thread &amp; Co.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="topbar">Free shipping on orders over $75 &nbsp;&mdash;&nbsp; New arrivals every Friday</div>
+
+    <nav class="main-nav" aria-label="Main Navigation">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">Thread<span>&</span>Co.</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="links.html">Links</a></li>
+                <li><a href="sitemap.html">Sitemap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We are here to help</p>
+    </div>
+
+    <section class="section">
+        <div class="inner">
+            <div class="contact-grid">
+
+                <!-- INFO -->
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <span class="rule" style="margin-left:0; margin-bottom:1.5rem;"></span>
+
+                
+
+                    <p><strong style="color:var(--white);">Address</strong></p>
+                    <p style="margin-bottom:1rem;">12 Stitch Street, Fashion District<br>New York, NY 10018</p>
+
+                    <p><strong style="color:var(--white);">Phone</strong></p>
+                    <p style="margin-bottom:1rem;"><a href="tel:+12125550188">+1 (212) 555-0188</a></p>
+
+                    <p><strong style="color:var(--white);">Email</strong></p>
+                    <p style="margin-bottom:1rem;"><a href="mailto:hello@threadandco.com">hello@threadandco.com</a></p>
+
+                    <p><strong style="color:var(--white);">Store Hours</strong></p>
+                    <p>
+                        Monday &ndash; Saturday: 10am &ndash; 7pm<br>
+                        Sunday: 11am &ndash; 5pm
+                    </p>
+
+                    <p style="margin-top:1.5rem; font-size:0.82rem;">
+                        For wholesale and press enquiries:
+                        <a href="mailto:trade@threadandco.com">trade@threadandco.com</a>
+                    </p>
+                </div>
+
+                <!-- FORM -->
+                <div class="contact-form">
+                    <h3>Send a Message</h3>
+                    <span class="rule" style="margin-left:0; margin-bottom:1.5rem;"></span>
+
+                    <div id="form-success" style="display:none; background:rgba(201,169,110,0.08); border:1px solid var(--accent); padding:1.2rem; margin-bottom:1.5rem;">
+                        <p style="color:var(--accent); font-weight:700; max-width:100%;">Message sent. We will get back to you within 1&ndash;2 business days.</p>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fname">First Name *</label>
+                            <input type="text" id="fname" placeholder="Jane">
+                            <span class="error-msg" id="err-fname">Please enter your first name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="lname">Last Name *</label>
+                            <input type="text" id="lname" placeholder="Smith">
+                            <span class="error-msg" id="err-lname">Please enter your last name.</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" placeholder="jane.smith@email.com">
+                        <span class="error-msg" id="err-email">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order">Order Number (if applicable)</label>
+                        <input type="text" id="order" placeholder="TC-000000">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <select id="subject">
+                            <option value="">-- Select --</option>
+                            <option>Order Query</option>
+                            <option>Returns &amp; Exchanges</option>
+                            <option>Product Question</option>
+                            <option>Wholesale Enquiry</option>
+                            <option>Press &amp; Media</option>
+                            <option>Other</option>
+                        </select>
+                        <span class="error-msg" id="err-subject">Please select a subject.</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" placeholder="How can we help you?"></textarea>
+                        <span class="error-msg" id="err-message">Please enter your message.</span>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" onclick="validateForm()" style="border:none; cursor:pointer;">Send Message</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="inner">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo">Thread<span>&</span>Co.</span>
+                    <p>Premium clothing crafted for the modern wardrobe. Quality over quantity, always.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html#men">Men</a></li>
+                        <li><a href="shop.html#women">Women</a></li>
+                        <li><a href="shop.html#outerwear">Outerwear</a></li>
+                        <li><a href="shop.html#accessories">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="links.html">Links</a></li>
+                        <li><a href="sitemap.html">Site Map</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <address>
+                        12 Stitch Street<br>Fashion District<br>New York, NY 10018<br><br>
+                        Tel: <a href="tel:+12125550188">+1 (212) 555-0188</a><br>
+                        Email: <a href="mailto:hello@threadandco.com">hello@threadandco.com</a>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Thread &amp; Co. | 12 Stitch Street, New York, NY 10018</p>
+                <nav aria-label="Secondary Navigation">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="links.html">Links</a>
+                    <a href="sitemap.html">Site Map</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function validateForm() {
+            var ok = true;
+
+            function check(fieldId, errId, cond) {
+                var f = document.getElementById(fieldId);
+                var e = document.getElementById(errId);
+                if (cond) {
+                    e.style.display = 'block';
+                    f.style.borderColor = '#e74c3c';
+                    ok = false;
+                } else {
+                    e.style.display = 'none';
+                    f.style.borderColor = '';
+                }
+            }
+
+            check('fname',   'err-fname',   document.getElementById('fname').value.trim() === '');
+            check('lname',   'err-lname',   document.getElementById('lname').value.trim() === '');
+            check('subject', 'err-subject', document.getElementById('subject').value === '');
+            check('message', 'err-message', document.getElementById('message').value.trim() === '');
+
+            var email = document.getElementById('email').value.trim();
+            check('email', 'err-email', !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+
+            if (ok) {
+                document.getElementById('form-success').style.display = 'block';
+                ['fname','lname','email','order','message'].forEach(function(id) {
+                    document.getElementById(id).value = '';
+                });
+                document.getElementById('subject').value = '';
+                document.getElementById('form-success').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+
+</body>
+</html>
